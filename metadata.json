@@ -1,0 +1,5 @@
+{
+  "name": "Setting Game",
+  "description": "A meta-game where adjusting the settings is the gameplay itself. Features mini-games for configuration and a physics-based pinball finale.",
+  "requestFramePermissions": []
+}
