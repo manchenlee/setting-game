@@ -1,20 +1,26 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Setting Game  
 
-# Run and deploy your AI Studio app
+**This game is available at [itch.io](https://mchenlee.itch.io/setting-game)**  
 
-This contains everything you need to run your app locally.
+You’re not allowed to play until the setting is complete!  
+不完成設定就不能開始玩的遊戲！  
 
-View your app in AI Studio: https://ai.studio/apps/drive/1qslEmHw38l9ziR3i4o5Z-V1CyR6Q5LeM
+Welcome to the Setting Game. Find a way to finish the setup... if you can!  
+歡迎來到 Setting Game，想辦法完成設定吧！  
 
-## Run Locally
+Inspired by Bad UI battles. 以 Bad UI 為靈感製作的小品。  
 
-**Prerequisites:**  Node.js
+Playtime: 3 – 5 minutes  
+遊玩時間：3 ~ 5 分鐘  
+
+※ Headphones recommended for the best experience.  
+※ 建議戴上耳機以獲得最佳體驗  
+
+## Credit  
+
+Music provided by CLASSICAL.DE.  
+"Summer - 3. Movement - Presto - RV. 315" is used under CC BY-NC 4.0.  
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+
+
